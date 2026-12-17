@@ -33,7 +33,7 @@ services:
 
   gpm_login_global_private_server_phpmyadmin:
     container_name: gpm_login_global_private_server_phpmyadmin
-    image: phpmyadmin/phpmyadmin:latest
+    image: phpmyadmin:latest
     restart: unless-stopped
     ports:
         - "${PMA_PORT}:80"
